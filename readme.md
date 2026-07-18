@@ -1,5 +1,7 @@
-# 3d model for [rcute-cube](https://github.com/r-cute/rcute-cube)
+# 3D-модель для [rcute-cube](https://github.com/r-cute/rcute-cube)
 
-## License
+> 🇺🇦 Це наша копія (дзеркало) архівного `r-cute/rcute-cube-model`. Довідку перекладено українською.
 
-This project is open sourced for educational purpose, Commercial usage is prohibited.
+## Ліцензія
+
+Проєкт відкрито з освітньою метою. Комерційне використання заборонено.
